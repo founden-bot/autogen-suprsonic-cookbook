@@ -1,0 +1,11 @@
+[project]
+name = "autogen-suprsonic-cookbook"
+version = "0.1.0"
+description = "AutoGen / AG2 async agent cookbooks powered by one Suprsonic API key"
+requires-python = ">=3.10"
+dependencies = [
+    "autogen-agentchat>=0.4.0",
+    "autogen-ext[openai]>=0.4.0",
+    "httpx>=0.27.0",
+    "suprsonic>=0.3.7",
+]
